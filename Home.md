@@ -14,5 +14,3 @@ $ bx seed | bx ec-new | bx ec-to-public | bx ec-to-address
 **Do not use `bx seed` outside of examples!** See [Random Numbers](Random-Numbers).
 
 If you encounter problems or have suggestions please use the [issues board](https://github.com/libbitcoin/libbitcoin-explorer/issues).
-
-**[Download Here](Download-BX)**
