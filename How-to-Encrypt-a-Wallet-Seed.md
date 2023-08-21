@@ -3,7 +3,7 @@ There are two standard ways of encrypting a wallet seed. The [Key Encryption](#u
 ### Using Key Encryption
 Create a new HD key from a 256 bit seed.
 ```sh
-$ bx seed -b 256 | bx hd-new
+$ echo [user entropy] | bx hd-new
 ```
 ```
 c82425d18a88ea6c5a92d06bc4ee26bfaf1b8782e7c0537544ae6dd40bb5083b
@@ -32,7 +32,7 @@ Save the encrypted private key `6PYVupXn6GTGVxpdVgamwbnTzh8hNAswxDeAhUc5ufTCRu8K
 ### Using Mnemonics
 Create a new mnemonic from a temporary seed. Longer seeds produce longer mnemonics.
 ```sh
-$ bx seed -b 128 | bx mnemonic-new
+$ echo [user entropy] | bx mnemonic-new
 ```
 ```
 betray senior exhibit slot apart affair welcome dog hockey razor cart side

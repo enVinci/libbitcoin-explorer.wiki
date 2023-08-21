@@ -55,7 +55,7 @@ xprv9wSp6B7kry3Vj9m1zSnLvN3xH8RdsPP1Mh7fAaR7aRLcQMKTR2vidYEeEg2mUCTAwCd6vnxVrcjf
 ### Example 5
 piped commands
 ```sh
-$ bx seed | hd-new | hd-private
+$ echo [user entropy] | hd-new | hd-private
 ```
 ```
 875d946b5db47508d67756250f63dd6d

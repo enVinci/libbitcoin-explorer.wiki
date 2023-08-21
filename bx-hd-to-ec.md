@@ -37,7 +37,7 @@ $ bx hd-to-ec xpub661MyMwAqRbcFtXgS5sYJABqqG9YLmC4Q1Rdap9gSE8NqtwybGhePY2gZ29ESF
 ### Example 3
 piped commands
 ```sh
-$ bx seed | bx hd-new | bx hd-to-ec
+$ echo [user entropy] | bx hd-new | bx hd-to-ec
 ```
 ```
 4ee7ae9ae9e6f1e9944ee1dab8f3d496

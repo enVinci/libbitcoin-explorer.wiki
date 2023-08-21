@@ -49,7 +49,6 @@
   * [mnemonic-new](bx-mnemonic-new)
   * [mnemonic-to-seed](bx-mnemonic-to-seed)
   * [qrcode](bx-qrcode)
-  * [seed](bx-seed)
   * [uri-decode](bx-uri-decode)
   * [uri-encode](bx-uri-encode)
   * [wif-to-ec](bx-wif-to-ec)

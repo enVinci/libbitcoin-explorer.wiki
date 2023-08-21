@@ -2,12 +2,12 @@ With the exception of [cert-new](bx-cert-new), any BX command that requires a ra
 
 > The `cert-new` command uses platform random number generation due to its reliance on the underlying [Curve ZMQ](http://curvezmq.org) implementation.
 
-The [seed](bx-seed) command is provided as a convenience for demonstrative purposes only, and **should never be used to secure real bitcoin**.
+The [seed](bx-seed) command was provided (prior to version 3.8.0) as a convenience for demonstrative purposes only
 
 ```
 $ bx help seed
 
-Usage: bx seed [-h] [--bit_length value] [--config value]                
+Usage: echo [user entropy] [-h] [--bit_length value] [--config value]
 
 Info: Generate a pseudorandom seed.                                      
 

@@ -1,6 +1,6 @@
 Create a new mnemonic from a temporary seed. Longer seeds produce longer mnemonics.
 ```sh
-$ bx seed -b 128 | bx mnemonic-new
+$ echo [user entropy] | bx mnemonic-new
 ```
 ```
 radar wreck account advance race sweet struggle advice basic spare deliver situate

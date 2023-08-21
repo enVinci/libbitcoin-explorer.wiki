@@ -54,7 +54,7 @@ modCdv4bPiVHWRhJPLRxdfKuzjxz275cah
 ### Example 5
 piped commands
 ```sh
-$ bx seed | bx ec-new | bx ec-to-public | bx ec-to-address
+$ echo [user entropy] | bx ec-new | bx ec-to-public | bx ec-to-address
 ```
 ```
 3f152b0e3c5806bd9cd2f7c833acd061
@@ -62,7 +62,6 @@ a927f06ad73c139d7f912c06700bc8ee8060ab0e5507e8119ddf56ad3dbb9576
 03255c8998fbf7d3820d4c6c73996467080750eeb51f050214b65d16da8cf2b8dc
 13ua8RRSxLpL5WL5cKUDepUCvJZgGWuKh7
 ```
-> Note that `$ bx seed` produces random output.
 
 ### Example 6
 *[Technical background of version 1 Bitcoin addresses]((https://en.bitcoin.it/wiki/Technical_background_of_version_1_Bitcoin_addresses))*

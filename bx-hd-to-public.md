@@ -39,7 +39,7 @@ xpub661MyMwAqRbcFW31YEwpkMuc5THy2PSt5bDMsktWQcFF8syAmRUapSCGu8ED9W6oDMSgv6Zz8ido
 ### Example 3
 piped commands
 ```sh
-$ bx seed | bx hd-new | bx hd-to-public
+$ echo [user entropy] | bx hd-new | bx hd-to-public
 ```
 ```
 53dc6e013ee4de6c858adb4ef75eb772

@@ -40,7 +40,7 @@ mwy5FX7MVgDutKYbXBxQG5q7EL6pmhHT58
 ### Example 3
 piped commands
 ```sh
-$ bx seed | bx ec-new | bx ec-to-public | bx bitcoin160 | bx address-encode
+$ echo [user entropy] | bx ec-new | bx ec-to-public | bx bitcoin160 | bx address-encode
 ```
 ```
 3ef002f66a2be8301106e39861433e9740f7e058a738738b

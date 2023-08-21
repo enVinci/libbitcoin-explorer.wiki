@@ -74,7 +74,7 @@ wrapper
 ### Example 5
 piped commands
 ```sh
-$ bx seed | bx ec-new | bx ec-to-public | bx ec-to-address | bx address-decode
+$ echo [user entropy] | bx ec-new | bx ec-to-public | bx ec-to-address | bx address-decode
 ```
 ```js
 f0630cf3954c95d53a021ee0bb6668dd

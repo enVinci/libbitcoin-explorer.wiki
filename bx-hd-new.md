@@ -48,7 +48,7 @@ The seed is less than 128 bits long.
 ### Example 4
 piped commands
 ```sh
-$ bx seed | bx hd-new
+$ echo [user entropy] | bx hd-new
 ```
 ```
 4cd28fdc7efc770749605d59d94fe7b0

@@ -74,7 +74,7 @@ xpub6D4BDPcP2GT577Vvch3R8wDkScZWzQzMMUm3PWbmWvVJrZwQY4VUNgqFJPMM3No2dFDFGTsxxpG5
 ### Example 7
 piped commands, private derivation
 ```sh
-$ bx seed | bx hd-new | bx hd-public
+$ echo [user entropy] | bx hd-new | bx hd-public
 ```
 ```
 091974a96a5bfc5b0d4a5ddb3ed987bf
@@ -84,7 +84,7 @@ xpub69jBNd8w5JXfxde1m46b1oHPVdnG4RWS46ZDSP5gVNph7AbDqJzbdRbpYsYwTKAec6YSMMZEZNXL
 ### Example 8
 piped commands, public derivation
 ```sh
-$ bx seed | bx hd-new | bx hd-to-public | bx hd-public
+$ echo [user entropy] | bx hd-new | bx hd-to-public | bx hd-public
 ```
 ```
 9d72c9d7e17468d5f789e841cfa11e19

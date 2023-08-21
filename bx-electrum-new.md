@@ -40,6 +40,6 @@ giggle crush argue inflict wear defy combine evolve tiger spatial crumble fury
 ### Example 2
 
 ```
-$ bx seed -b 136 | bx electrum-new
+$ echo [user entropy] | bx electrum-new
 fatigue mind comfort web follow wonder vibrant pear guide key seed cup abuse
 ```

@@ -1,9 +1,7 @@
 Generate a **private key** from a random **seed** value.
 ```sh
-$ bx seed | bx ec-new
+$ echo [user entropy] | bx ec-new
 ```
-
-**Do not use `bx seed` to receive real bitcoin!** See [Random Numbers](Random-Numbers).
 
 ```
 dbcd61584666028ac88798bacdc76f4b (seed)

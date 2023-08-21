@@ -48,7 +48,7 @@ $ bx ek-address passphraseryQXuRZZQ3Jw5rAT7m6MzxkGSSRmysq3Ayj9vuEHEnbVPJSmRQ2xYF
 ### Example 3
 piped commands
 ```sh
-$ bx seed | bx ek-address passphraseryQXuRZZQ3Jw5rAT7m6MzxkGSSRmysq3Ayj9vuEHEnbVPJSmRQ2xYFKDKjGYrq
+$ echo [user entropy] | bx ek-address passphraseryQXuRZZQ3Jw5rAT7m6MzxkGSSRmysq3Ayj9vuEHEnbVPJSmRQ2xYFKDKjGYrq
 ```
 ```
 7113f4c2e8f67b61225c9a619cd984b63f28df434bf18217 

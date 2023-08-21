@@ -49,7 +49,7 @@ $ bx ec-to-wif -u 0c28fca386c7a227600b2fe50b7cae11ec86d3bf1fbe471be89827e19d72aa
 ### Example 4
 piped commands
 ```sh
-$ bx seed | bx ec-new | bx ec-to-wif
+$ echo [user entropy] | bx ec-new | bx ec-to-wif
 ```
 ```
 6e3f120eb1b8c51486775550b7a44d84

@@ -45,7 +45,7 @@ $ bx ec-to-ek "" 261fc32e9f29c70e3d898aa7db028c81ede0658e8ff8ffab8160073c048ae83
 ### Example 3
 piped commands
 ```sh
-$ bx seed | bx ec-new | bx ec-to-ek "my passphrase"
+$ echo [user entropy] | bx ec-new | bx ec-to-ek "my passphrase"
 ```
 ```
 349e9b1e16620f3af0c8cdd313540c8c4174fc9aa7100f7e

@@ -37,7 +37,7 @@ $ bx ec-to-public -u 8ed1d17dabce1fccbbe5e9bf008b318334e5bcc78eb9e7c1ea850b7eb0d
 ### Example 2
 piped commands
 ```sh
-$ bx seed | bx ec-new | bx ec-to-public
+$ echo [user entropy] | bx ec-new | bx ec-to-public
 ```
 ```
 2deeac24fa1b0678c71f2427400c35ac

@@ -117,7 +117,7 @@ WARNING: The specified words are not a valid mnemonic in any supported dictionar
 ### Example 12
 piped commands
 ```sh
-$ bx seed | bx mnemonic-new | bx mnemonic-to-seed | bx hd-new
+$ echo [user entropy] | bx mnemonic-new | bx mnemonic-to-seed | bx hd-new
 ```
 ```
 655a1ed2d4fef69bb314198c7327f23c

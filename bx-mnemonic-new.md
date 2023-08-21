@@ -43,7 +43,7 @@ rival hurdle address inspire tenant almost turkey safe asset step lab boy
 ### Example 3
 piped commands, 128 bit seed
 ```sh
-$ bx seed -b 128 | bx mnemonic-new
+$ echo [user entropy] | bx mnemonic-new
 ```
 ```
 36e0ee880a21b1fe4333121499f5d0c9

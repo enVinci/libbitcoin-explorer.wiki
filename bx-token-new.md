@@ -90,7 +90,7 @@ passphraseeJe8PsbqqTpXKHHL5CupNg3hf396MFAHUeFf1k74zFs2pqxM9ARwjKLh4Px1sB
 ### Example 8
 piped commands, no lot/sequence (default when salt at least 64 bits)
 ```sh
-$ bx seed | bx token-new "my passphrase"
+$ echo [user entropy] | bx token-new "my passphrase"
 ```
 ```
 f6af40a01b79c95fef5e397eca05e27d7a3d1c35b01108db
