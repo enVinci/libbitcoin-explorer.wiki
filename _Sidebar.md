@@ -8,6 +8,7 @@
   * [Random Numbers](Random-Numbers)
   * [Testnet Support](Testnet-Support)
   * [Version History](Version-History)
+  * [CVE-2023-39910](CVE-2023-39910)
 * **Developer Information**
   * [Design Overview](Design-Overview)
   * [Explorer Library](Explorer-Library)
