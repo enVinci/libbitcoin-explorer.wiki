@@ -1,3 +1,5 @@
+# Prebuilt binaries are no longer provided for BX version 3.
+
 # Version 3.2.0
 
 ### WARNING
@@ -8,9 +10,9 @@ Each download is a single executable file.
 
 | OS | File | Bytes |
 |----|------|-------|
-|![linux](https://github.com/libbitcoin/libbitcoin-explorer/wiki/linux.png) | [`bx-linux-x64-qrcode`](https://github.com/libbitcoin/libbitcoin-explorer/releases/download/v3.2.0/bx-linux-x64-qrcode) | `5,037,768` |
-|![osx](https://github.com/libbitcoin/libbitcoin-explorer/wiki/osx.png) | [`bx-osx-x64-qrcode`](https://github.com/libbitcoin/libbitcoin-explorer/releases/download/v3.2.0/bx-osx-x64-qrcode) | `5,589,720` |
-|![windows](https://github.com/libbitcoin/libbitcoin-explorer/wiki/windows.png) | [`bx-windows-x64-icu.exe`](https://github.com/libbitcoin/libbitcoin-explorer/releases/download/v3.2.0/bx-windows-x64-icu.exe) | `5,404,160` |
+|![linux](https://github.com/libbitcoin/libbitcoin-explorer/wiki/linux.png) | `bx-linux-x64-qrcode` | `5,037,768` |
+|![osx](https://github.com/libbitcoin/libbitcoin-explorer/wiki/osx.png) | `bx-osx-x64-qrcode` | `5,589,720` |
+|![windows](https://github.com/libbitcoin/libbitcoin-explorer/wiki/windows.png) | `bx-windows-x64-icu.exe` | `5,404,160` |
 
 ### Integrity Validation
 Validate the integrity of the download by calculating a SHA-256 hash of the file and comparing the result to that in the signed message below. If you do not have a previously verified version of [BX](https://github.com/libbitcoin/libbitcoin-explorer/wiki) you can use any local or online [hash computer](http://onlinemd5.com) to calculate the hash values.
