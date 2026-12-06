@@ -54,6 +54,16 @@
   * [uri-encode](bx-uri-encode)
   * [wif-to-ec](bx-wif-to-ec)
   * [wif-to-public](bx-wif-to-public)
+* **[BIP85 Commands](BIP85-Commands)**
+  * [bip85-base64](bx-bip85-base64)
+  * [bip85-base85](bx-bip85-base85)
+  * [bip85-dice](bx-bip85-dice)
+  * [bip85-entropy](bx-bip85-entropy)
+  * [bip85-hex](bx-bip85-hex)
+  * [bip85-mnemonic](bx-bip85-mnemonic)
+  * [bip85-nostr](bx-bip85-nostr)
+  * [bip85-wif](bx-bip85-wif)
+  * [bip85-xprv](bx-bip85-xprv)
 * **[Key Encryption Commands](Key-Encryption-Commands)**
   * [ec-to-ek](bx-ec-to-ek)
   * [ek-address](bx-ek-address)
